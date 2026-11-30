@@ -1,0 +1,12 @@
+UPDATE `users` SET `password` = '$2y$10$2CD0n..emolcPzHSKAMxi.O9amyeOPdyscAIE68jvOCm0HTw7ueaO'
+
+ALTER TABLE `marks_setup_all_exams` ADD `display_name` VARCHAR(191) NULL DEFAULT NULL AFTER `exam_name`;
+ALTER TABLE `six_onward_standard_exams` ADD `display_name` VARCHAR(191) NULL DEFAULT NULL AFTER `exam_name`
+ALTER TABLE `six_onward_student_marks` ADD `displayname` VARCHAR(191) NULL DEFAULT NULL AFTER `examname`;
+ALTER TABLE `six_onward_student_subject_heading_marks` ADD `exams_arr` VARCHAR(191) NULL DEFAULT NULL AFTER `absent_arr`;
+
+ALTER TABLE `subject_basics` ADD `elective` TINYINT(1) NULL DEFAULT '0' AFTER `additional_subject`;
+ALTER TABLE `six_onward_standard_subjects` ADD `elective` TINYINT(1) NULL DEFAULT '0' AFTER `scholastic`;
+ALTER TABLE `six_onward_student_marks` ADD `na` TINYINT(1) NULL DEFAULT '0' AFTER `absent`;
+
+ALTER TABLE `rc_remarks` ADD `student_profile` TEXT NULL DEFAULT NULL AFTER `remedial_help`;

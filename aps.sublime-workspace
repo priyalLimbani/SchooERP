@@ -1,0 +1,2506 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"employee_basic",
+				"employee_basic_id"
+			],
+			[
+				"Employee",
+				"Employee_payslip"
+			],
+			[
+				"ajax",
+				"ajax"
+			],
+			[
+				"variabl",
+				"variablesalary"
+			],
+			[
+				"ac",
+				"action\tAttr"
+			],
+			[
+				"number",
+				"number\tnumber"
+			],
+			[
+				"mi",
+				"min\tAttr"
+			],
+			[
+				"uc",
+				"ucwords"
+			],
+			[
+				"margin",
+				"margin-bottom\tproperty"
+			],
+			[
+				"font-s",
+				"font-size\tproperty"
+			],
+			[
+				"wi",
+				"width\tproperty"
+			],
+			[
+				"strto",
+				"strtoupper"
+			],
+			[
+				"Collected",
+				"CollectedFee"
+			],
+			[
+				"st",
+				"style\tTag"
+			],
+			[
+				"academic",
+				"academicyear"
+			],
+			[
+				"bas",
+				"base\tTag"
+			],
+			[
+				"op",
+				"option\tTag"
+			],
+			[
+				"str_",
+				"str_replace"
+			],
+			[
+				"bs3",
+				"bs3-block-button\tbs3-block-button"
+			],
+			[
+				"back",
+				"background-color\tproperty"
+			],
+			[
+				"li",
+				"li\tTag"
+			],
+			[
+				"thead",
+				"theadx2\ttheadx2"
+			],
+			[
+				"backg",
+				"background-position\tproperty"
+			],
+			[
+				"skill_heading",
+				"skill_heading_id"
+			],
+			[
+				"forea",
+				"foreachk\tPHP: foreach {key} {value} statement"
+			],
+			[
+				"Skillheadi",
+				"skillheadings"
+			],
+			[
+				"pad",
+				"padding-bottom"
+			],
+			[
+				"font",
+				"font-size"
+			],
+			[
+				"modeldetail",
+				"modeldetails"
+			],
+			[
+				"text",
+				"text-align"
+			],
+			[
+				"hei",
+				"height"
+			],
+			[
+				"re",
+				"required\tAttr"
+			],
+			[
+				"margi-",
+				"margin-top"
+			],
+			[
+				"StudentB",
+				"Student_basic"
+			],
+			[
+				"patientregist",
+				"patientregister_id"
+			],
+			[
+				"bs3-b",
+				"bs3-button:info\tbs3-button-info"
+			],
+			[
+				"margi",
+				"margin-bottom"
+			],
+			[
+				"min",
+				"min-width"
+			],
+			[
+				"text-a",
+				"text-align"
+			],
+			[
+				"z",
+				"z-index"
+			],
+			[
+				"button",
+				"bs3-button\tbs3-button"
+			],
+			[
+				"textbo",
+				"textbox\ttextbox"
+			],
+			[
+				"dropdown",
+				"dropdown\tdropdown"
+			],
+			[
+				"onl",
+				"onclick\tAttr"
+			],
+			[
+				"checbox",
+				"fi-checkbox\t<i>"
+			],
+			[
+				"CollectedF",
+				"CollectedFeeMonthParticular"
+			],
+			[
+				"float",
+				"is_float"
+			],
+			[
+				"i",
+				"i\tTag"
+			],
+			[
+				"onkey",
+				"onkeypress\tAttr"
+			],
+			[
+				"onk",
+				"onkeyup\tAttr"
+			],
+			[
+				"due_date",
+				"due_date_to_store"
+			],
+			[
+				"for",
+				"foreachk\tPHP: foreach {key} {value} statement"
+			],
+			[
+				"bs3-ta",
+				"bs3-table\tbs3-table"
+			],
+			[
+				"bs3-tab",
+				"bs3-table\tbs3-table"
+			],
+			[
+				"bs3-t",
+				"bs3-table\tbs3-table"
+			],
+			[
+				"link",
+				"linkcheckbox\tlinkcheckbox"
+			],
+			[
+				"height",
+				"max-height"
+			],
+			[
+				"getEleme",
+				"getElementsByClassName"
+			],
+			[
+				"drop",
+				"dropdown\tdropdown"
+			],
+			[
+				"inr",
+				"pf-inr\t<span>"
+			],
+			[
+				"a",
+				"ai-picture\t<span>"
+			],
+			[
+				"q",
+				"ai-qrcode\t<span>"
+			],
+			[
+				"fa-close",
+				"far-window-close\t<i>"
+			],
+			[
+				"has",
+				"hasMany\thasMany"
+			],
+			[
+				"lastf",
+				"lastfine"
+			],
+			[
+				"o",
+				"off"
+			],
+			[
+				"be",
+				"beforeunload"
+			],
+			[
+				"tbody",
+				"tbodyx5\ttbodyx5"
+			],
+			[
+				"stu",
+				"student"
+			],
+			[
+				"sta",
+				"standard"
+			],
+			[
+				"but",
+				"bs3-button\tbs3-button"
+			],
+			[
+				"day",
+				"day_num"
+			],
+			[
+				"student_basic",
+				"student_basic_id"
+			],
+			[
+				"em",
+				"empty"
+			],
+			[
+				"get",
+				"getElementsByClassName"
+			],
+			[
+				"lo",
+				"log"
+			],
+			[
+				"s",
+				"string\t字符串处理函数"
+			],
+			[
+				"dat",
+				"dates"
+			],
+			[
+				"end",
+				"end_date"
+			],
+			[
+				"start",
+				"start_date"
+			],
+			[
+				"du",
+				"due"
+			],
+			[
+				"Student",
+				"Student_basic"
+			],
+			[
+				"fee",
+				"fees"
+			],
+			[
+				"slab",
+				"slabs_id"
+			],
+			[
+				"collected_fee",
+				"collected_fee_id"
+			],
+			[
+				"use",
+				"use\tPHP: namespace use declaration"
+			],
+			[
+				"el",
+				"elseif\tPHP: elseif statement"
+			],
+			[
+				"standard",
+				"standard_id"
+			],
+			[
+				"pho",
+				"photo_id"
+			],
+			[
+				"emai",
+				"emailModels"
+			],
+			[
+				"email",
+				"emailModels"
+			],
+			[
+				"bc",
+				"bcrypt"
+			],
+			[
+				"new",
+				"newemailid"
+			],
+			[
+				"str",
+				"strong\tTag"
+			],
+			[
+				"selected",
+				"selectedmodels"
+			],
+			[
+				"select",
+				"selected"
+			],
+			[
+				"video",
+				"videoid"
+			],
+			[
+				"remove",
+				"remove"
+			],
+			[
+				"val",
+				"values"
+			],
+			[
+				"mode",
+				"modeldetail_id"
+			],
+			[
+				"model",
+				"modeldetails"
+			],
+			[
+				"tr",
+				"true"
+			],
+			[
+				"in",
+				"input\tTag"
+			],
+			[
+				"all",
+				"allcandidates"
+			],
+			[
+				"compe",
+				"Complete"
+			],
+			[
+				"due",
+				"duedate"
+			],
+			[
+				"pri",
+				"price"
+			],
+			[
+				"inc",
+				"include"
+			],
+			[
+				"Ex",
+				"EXact_Resp_Code"
+			],
+			[
+				"Bank",
+				"Bank_Resp_Code"
+			],
+			[
+				"oder",
+				"order_id"
+			],
+			[
+				"Ord",
+				"order_id"
+			],
+			[
+				"D",
+				"DollarAmount"
+			],
+			[
+				"C",
+				"Client_Email"
+			],
+			[
+				"order",
+				"order_id"
+			],
+			[
+				"Ba",
+				"Bank_Resp_Code"
+			],
+			[
+				"cl",
+				"Client_Email"
+			],
+			[
+				"Cl",
+				"Client_IP"
+			],
+			[
+				"user",
+				"user"
+			],
+			[
+				"test",
+				"test_transaction"
+			],
+			[
+				"PHP",
+				"php"
+			],
+			[
+				"fo",
+				"form"
+			],
+			[
+				"else",
+				"else\tPHP: else statement"
+			],
+			[
+				"other",
+				"otherrecord"
+			],
+			[
+				"sec3or",
+				"sec3organismarray"
+			],
+			[
+				"sec3",
+				"sec3organism"
+			],
+			[
+				"Bsi",
+				"Bsimatchingculturespecimen"
+			],
+			[
+				"Pa",
+				"Patientregister"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "resources/views/accounts/fee/includes/include/daycarefee.blade.php",
+			"settings":
+			{
+				"buffer_size": 2823,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "database/migrations/2018_01_16_095756_create_student_basics_table.php",
+			"settings":
+			{
+				"buffer_size": 3002,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/feereportoutstanding/index.blade.php",
+			"settings":
+			{
+				"buffer_size": 2415,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/accounts/fee/receipt.blade.php",
+			"settings":
+			{
+				"buffer_size": 3064,
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/feereportoutstanding/list.blade.php",
+			"settings":
+			{
+				"buffer_size": 1536,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/new.blade.php",
+			"settings":
+			{
+				"buffer_size": 307,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/feedetail.blade.php",
+			"settings":
+			{
+				"buffer_size": 3866,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/monthloop.blade.php",
+			"settings":
+			{
+				"buffer_size": 4725,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/transportfee.blade.php",
+			"settings":
+			{
+				"buffer_size": 1784,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "app/Http/Controllers/CollectedFeeController.php",
+			"settings":
+			{
+				"buffer_size": 25708,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "app/Http/Controllers/AccountsreportController.php",
+			"settings":
+			{
+				"buffer_size": 3007,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/index.blade.php",
+			"settings":
+			{
+				"buffer_size": 2748,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "routes/web.php",
+			"settings":
+			{
+				"buffer_size": 55171,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/layouts/superadmin/sidenav.blade.php",
+			"settings":
+			{
+				"buffer_size": 9272,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/mealfee.blade.php",
+			"settings":
+			{
+				"buffer_size": 1732,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/discounts.blade.php",
+			"settings":
+			{
+				"buffer_size": 353,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/daycarefee.blade.php",
+			"settings":
+			{
+				"buffer_size": 1752,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		},
+		{
+			"file": "resources/views/accounts/due_fee/includes/include/fines.blade.php",
+			"settings":
+			{
+				"buffer_size": 510,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 209.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"upper",
+				"Convert Case: Upper Case"
+			],
+			[
+				"swap",
+				"Swap Selections"
+			],
+			[
+				"upp",
+				"Convert Case: Upper Case"
+			],
+			[
+				"conver case",
+				"Convert Case: Lower Case"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"",
+				"Swap Selections"
+			],
+			[
+				"case",
+				"Convert Case: Upper Case"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"json",
+				"Set Syntax: JSON"
+			],
+			[
+				"in",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"editmethodcontroller",
+				"Snippet: editmethodcontroller"
+			],
+			[
+				"indexcontrollerXcompact1",
+				"Snippet: indexcontrollerXcompact1"
+			],
+			[
+				"updatemethodcontroller",
+				"Snippet: updatemethodcontroller"
+			],
+			[
+				"indent",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"s",
+				"Swap Selections"
+			],
+			[
+				"inde",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"packag",
+				"Package Control: Install Package"
+			],
+			[
+				"package",
+				"Package Control: Install Package"
+			],
+			[
+				"bs3",
+				"Snippet: bs3-button"
+			],
+			[
+				"inden",
+				"Indentation: Reindent Lines"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"pa",
+				"Package Control: Remove Package"
+			],
+			[
+				"pack",
+				"Package Control: Remove Package"
+			],
+			[
+				"packa",
+				"Package Control: Remove Package"
+			],
+			[
+				"pac",
+				"Package Control: Remove Package"
+			],
+			[
+				"Laravel ",
+				"Laravel Artisan 5: Serve"
+			],
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"view",
+				"View: Toggle Menu"
+			],
+			[
+				"la",
+				"Laravel Artisan 5: Make:Migration"
+			],
+			[
+				"lava",
+				"Package Control: Advanced Install Package"
+			],
+			[
+				"Snippet: rgst",
+				"Snippet: registrationform"
+			],
+			[
+				"add",
+				"Package Control: Add Repository"
+			]
+		],
+		"width": 540.0
+	},
+	"console":
+	{
+		"height": 286.0,
+		"history":
+		[
+			"print 'a'",
+			"-h",
+			"artisan",
+			"php",
+			"tinker",
+			"php artisan tinker",
+			"$ php artisan",
+			"php artisan",
+			"import urllib.request,os,hashlib; h = 'df21e130d211cfc94d9b0905775a7c0f' + '1e3d39e33b79698005270310898eea76'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://packagecontrol.io/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)"
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/Laravel/ambienceschoolerp",
+		"/C/Laravel/ambienceschoolerp/resources",
+		"/C/Laravel/ambienceschoolerp/resources/views",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee",
+		"/C/Laravel/ambienceschoolerp/resources/views/feereportoutstanding",
+		"/C/Laravel/ambienceschoolerp/storage",
+		"/C/Laravel/ambienceschoolerp/storage/app",
+		"/C/Laravel/ambienceschoolerp/storage/app/public",
+		"/C/Laravel/ambienceschoolerp/storage/app/storage",
+		"/C/Laravel/ambienceschoolerp/storage/app/upload",
+		"/C/Laravel/ambienceschoolerp/storage/framework"
+	],
+	"file_history":
+	[
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/AccountsreportController.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/CollectedFeeController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/receipt.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/monthloop.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/transportfee.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/discounts.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/fines.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/mealfee.blade.php",
+		"/C/Laravel/ambienceschoolerp/routes/web.php",
+		"/C/Laravel/ambienceschoolerp/app/Student_basic.php",
+		"/C/Laravel/ambienceschoolerp/app/Standard.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/feereportoutstanding/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/feereportoutstanding/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/StudentFeetypeLink.php",
+		"/C/Laravel/ambienceschoolerp/app/helpers.php",
+		"/C/Laravel/ssi/resources/views/superadmin/hospitals/new.blade.php",
+		"/C/wamp64/www/ensinvoice/jax/add_project.php",
+		"/C/Laravel/ambienceschoolerp/app/CollectedFeeMonthParticular.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/feereport/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/feereport/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/layouts/superadmin/sidenav.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/receiptcopy.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/CollectedFee.php",
+		"/C/Laravel/purplethoughts/app/Http/Controllers/AdminModelController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/include/daycarefee.blade.php",
+		"/C/Laravel/ambienceschoolerp/queries.txt",
+		"/C/wamp64/www/ens/jax/query_for_add.php",
+		"/C/wamp64/www/ens/add.php",
+		"/C/Laravel/ssi/resources/views/hospital/crf/new.blade.php",
+		"/C/wamp64/www/ensinvoice/include/connect_db.php",
+		"/C/Laravel/aiims/public/js/main2.js",
+		"/C/Laravel/ssi/database/migrations/2014_10_12_000000_create_users_table.php",
+		"/C/Laravel/ssi/config/database.php",
+		"/C/Laravel/ambienceschoolerp/public/js/main.js",
+		"/C/Laravel/ambienceschoolerp/resources/views/student/edittabincludes/feetypes.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/student/edit.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/feetype/new.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/StudentBasicController.php",
+		"/C/Windows/System32/drivers/etc/hosts",
+		"/C/Downloads/Adobe Illustrator CC 2015 19.0.0 (64-Bit) + Crack/ReadMe.txt",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/FeetypeController.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_07_31_125754_create_feetype_standard_links_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/feetype/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/feetype/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Feetype_standard_link.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2018_10_29_163710_create_student_feetype_links_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/student/new.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/feetype/edit.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/student/edittabincludes/feetypes",
+		"/C/Laravel/ambienceschoolerp/public/index.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/salaryreport/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/salaryreport/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/EmployeeController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/idcards/employee/front.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Employee_basic.php",
+		"/C/Laravel/ambienceschoolerp/app/Mail/salaryupdatemail.php",
+		"/C/Laravel/ambienceschoolerp/app/Employee_payslip.php",
+		"/C/Downloads/Adobe Photoshop CC 2015 (20150529.r.88) (32+64Bit) + Crack/ReadMe.txt",
+		"/C/Laravel/livepoll/public/js/app.js",
+		"/C/Laravel/ambienceschoolerp/resources/views/layouts/superadmin/master.blade.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_07_31_120002_create_employee_joinings_table.php",
+		"/C/Laravel/ambienceschoolerp/app/Position.php",
+		"/C/Laravel/ambienceschoolerp/app/Employee_joining.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_11_23_055336_create_positions_table.php",
+		"/C/Laravel/ambienceschoolerp/public/css/erp.css",
+		"/C/Laravel/ambienceschoolerp/public/js/monthrangepicker.js",
+		"/C/Users/shubh/Desktop/test/dropdown.js",
+		"/C/Users/shubh/Desktop/test/index.htm",
+		"/C/Users/shubh/Desktop/Semantic-UI-master/examples/bootstrap.html",
+		"/C/Users/shubh/Desktop/Semantic-UI-master/examples/theming.html",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarytransfer/edit.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/teacher/profile/edittabincludes/salary.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/teacher/profile/edittabincludes/salaryslips.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/teacher/profile/payslip.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/SalarysheetController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/edittabincludes/salary.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/new.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarybanksheet/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/TeacherProfileController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarytransfer/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarybanksheet/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/variablesalary/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/layouts/settings/sidenav.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/AjaxController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/payroll/edit.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/settings/payroll/new.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/aggregatetds/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/edittabincludes/joining.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/aggregatetds/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/updatepassword.txt",
+		"/C/Users/shubh/AppData/Roaming/Sublime Text 3/Packages/Laravel-Cheat-Sheet/snippets/Eloquent.sublime-settings",
+		"/C/Users/shubh/AppData/Roaming/Sublime Text 3/Packages/User/Preferences.sublime-settings",
+		"/C/Laravel/ambienceschoolerp/resources/views/teacher/profile/edittabincludes/joining.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/EmployeePayslipsController.php",
+		"/C/Laravel/ambienceschoolerp/app/Employee_payslip_detail.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_07_31_120104_create_employee_payslips_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/edittabincludes/salaryslips.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Accounts_transaction.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2018_01_11_100831_create_leave_deduction_amounts_table.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_07_31_120336_create_employee_payslip_details_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/variablesalary/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/storage/framework/views/a475faef2738e48b63907e029ddea5a6d0868a8e.php",
+		"/C/Laravel/ssi/composer.json",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarytransfer/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarybanksheet/daysdeduction/modalcontent.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/salarytransfer/new.blade.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2018_10_22_110057_create_entrypays_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/bugreport/bugreportmail.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Entrypay.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2017_07_31_095844_create_employee_basics_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/employee/edittabincludes/basic.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/student/edittabincludes/admission.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/studentcount/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/attendancereport/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/attendancereport/index.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/StatController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/attendancereport/tillnow.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/StatAttendance.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/teacher/attendance/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/database/migrations/2018_10_17_103117_create_stat_attendances_table.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/studentcount/list.blade.php",
+		"/C/Laravel/ambienceschoolerp/app/Http/Controllers/AttendanceTeacherController.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/layouts/superadmin/nav.blade.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/stat/studentcount",
+		"/C/Laravel/ambienceschoolerp/app/Student_transport.php",
+		"/C/Laravel/ambienceschoolerp/resources/views/accounts/fee/includes/feedetail.blade.php"
+	],
+	"find":
+	{
+		"height": 43.0
+	},
+	"find_in_files":
+	{
+		"height": 122.0,
+		"where_history":
+		[
+			""
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"please-wait",
+			"Student_basic",
+			"AccountsreportController",
+			"students",
+			".fee.",
+			"float",
+			"due_admission_fee",
+			"update_student_dues",
+			"{{--",
+			"due_total_daycare_fee_months",
+			"due_fines",
+			"$student->",
+			"due_fines",
+			"student->",
+			"due_fines",
+			"$student->",
+			"due_total_meal_fee",
+			"due_total_meal_fee_month",
+			"due_total_meal_fee",
+			"due_total_meal_fee_month",
+			"due_discounts",
+			"particulartotal",
+			"lateFee",
+			"column_name",
+			"student",
+			"isFeetypechecked",
+			"StudentFeetypeLink::",
+			"AGE",
+			"collected_fee",
+			"collectedfee",
+			"td",
+			"tr",
+			"td",
+			"collectedfee",
+			"Fine total",
+			"totalfeefine",
+			"totalfeesum",
+			"th",
+			"feetypes",
+			"Feetype",
+			"feetype",
+			"Feetype",
+			"collectedfee",
+			"collected_fees",
+			"siblin",
+			"siblink",
+			"standard_id",
+			"9",
+			"tab9",
+			"feetype",
+			"$feetype->amount",
+			"feetype_id",
+			"collected_fees",
+			"Department",
+			"salaryreport",
+			"report",
+			"tr",
+			"APSG/",
+			".'/'.$year",
+			"con",
+			"Con",
+			"con",
+			"CON",
+			"salary",
+			"TransactionalSms",
+			"employee_id",
+			"detailname",
+			"Arrears",
+			"th",
+			"tds",
+			"fixeddiductions",
+			"earning",
+			"fixedearnings",
+			"fixeddiductions",
+			"Employee_payslip",
+			"d2",
+			"lower",
+			"upperdate",
+			"console",
+			"index",
+			"mpr-",
+			"mrp-lowerMonth",
+			"mpr-fiscal-ytd",
+			"mrp-lowerDate",
+			"size()",
+			"report",
+			"tds",
+			"list",
+			"employee_payslip_otherdetail",
+			"Employee_payslip_otherdetail",
+			"employee_payslips",
+			"payroll",
+			"tablename",
+			"payroll",
+			"position",
+			"'CON'.sprintf('%03d',$join_series);",
+			"paysli",
+			"datefi",
+			"$request->staffcategory==\"Teaching staff consultant\"",
+			"payslip",
+			"employee_basic",
+			"Employee_basic",
+			"employee_basic",
+			"Employee_basic",
+			"</b>",
+			"<b>",
+			"leave_deduction_amount",
+			"detail",
+			"paysl",
+			"payslip->employee",
+			"employeeid",
+			"$transaction->salarytransfer",
+			"transaction",
+			"payslip",
+			"payslips(",
+			"payslip(",
+			"payslip",
+			"transaction",
+			"gross",
+			"$deductionvalue",
+			"deductionva",
+			"grosssalary",
+			"netsala",
+			"netsalary",
+			"earningvalue",
+			"edit",
+			"Employee_salary_otherdetail",
+			"employee_salary_otherdetail"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"placeholder=\"dd-mm-yyyy\" autocomplete=\"off\""
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"folders":
+	[
+		{
+			"path": "C:\\Laravel\\ambienceschoolerp"
+		}
+	],
+	"groups":
+	[
+		{
+			"selected": 3,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "resources/views/accounts/fee/includes/include/daycarefee.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2823,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								2546,
+								2523
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 9,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "database/migrations/2018_01_16_095756_create_student_basics_table.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3002,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								2085,
+								2085
+							],
+							[
+								2291,
+								2291
+							],
+							[
+								2430,
+								2430
+							],
+							[
+								2572,
+								2572
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 792.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 17,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "resources/views/feereportoutstanding/index.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2415,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								110,
+								110
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 3,
+					"file": "resources/views/accounts/fee/receipt.blade.php",
+					"semi_transient": true,
+					"settings":
+					{
+						"buffer_size": 3064,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								3041,
+								2947
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 2112.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				},
+				{
+					"buffer": 4,
+					"file": "resources/views/feereportoutstanding/list.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1536,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								1530,
+								1467
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 330.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 3,
+					"type": "text"
+				},
+				{
+					"buffer": 5,
+					"file": "resources/views/accounts/due_fee/new.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 307,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								110,
+								110
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 6,
+					"type": "text"
+				},
+				{
+					"buffer": 6,
+					"file": "resources/views/accounts/due_fee/includes/feedetail.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3866,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								781,
+								781
+							],
+							[
+								1699,
+								1699
+							],
+							[
+								2572,
+								2572
+							],
+							[
+								3502,
+								3502
+							],
+							[
+								3675,
+								3675
+							],
+							[
+								3830,
+								3830
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1496.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 16,
+					"type": "text"
+				},
+				{
+					"buffer": 7,
+					"file": "resources/views/accounts/due_fee/includes/include/monthloop.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 4725,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								4420,
+								4420
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 132.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 15,
+					"type": "text"
+				},
+				{
+					"buffer": 8,
+					"file": "resources/views/accounts/due_fee/includes/include/transportfee.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1784,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								1783,
+								1783
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 462.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 10,
+					"type": "text"
+				},
+				{
+					"buffer": 9,
+					"file": "app/Http/Controllers/CollectedFeeController.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 25708,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								1264,
+								1264
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1166.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 5,
+					"type": "text"
+				},
+				{
+					"buffer": 10,
+					"file": "app/Http/Controllers/AccountsreportController.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 3007,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								2998,
+								2681
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1320.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 8,
+					"type": "text"
+				},
+				{
+					"buffer": 11,
+					"file": "resources/views/accounts/due_fee/index.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 2748,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								2734,
+								2734
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1584.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 7,
+					"type": "text"
+				},
+				{
+					"buffer": 12,
+					"file": "routes/web.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 55171,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								39764,
+								39785
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/PHP/PHP.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 25256.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 4,
+					"type": "text"
+				},
+				{
+					"buffer": 13,
+					"file": "resources/views/layouts/superadmin/sidenav.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 9272,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								9129,
+								9129
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 3102.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"type": "text"
+				},
+				{
+					"buffer": 14,
+					"file": "resources/views/accounts/due_fee/includes/include/mealfee.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1732,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								1732,
+								1732
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 528.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 11,
+					"type": "text"
+				},
+				{
+					"buffer": 15,
+					"file": "resources/views/accounts/due_fee/includes/include/discounts.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 353,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 12,
+					"type": "text"
+				},
+				{
+					"buffer": 16,
+					"file": "resources/views/accounts/due_fee/includes/include/daycarefee.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 1752,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								1751,
+								1751
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 462.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 13,
+					"type": "text"
+				},
+				{
+					"buffer": 17,
+					"file": "resources/views/accounts/due_fee/includes/include/fines.blade.php",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 510,
+						"regions":
+						{
+							"bookmarks":
+							{
+								"flags": 144,
+								"icon": "Packages/Theme - Default/common/bookmark.png",
+								"regions":
+								[
+								],
+								"scope": "string"
+							}
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Laravel Blade Highlighter/blade.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 14,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 31.0
+	},
+	"input":
+	{
+		"height": 54.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.exec":
+	{
+		"height": 160.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"output.unsaved_changes":
+	{
+		"height": 124.0
+	},
+	"pinned_build_system": "",
+	"project": "",
+	"replace":
+	{
+		"height": 58.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"sidena",
+				"resources\\views\\layouts\\superadmin\\sidenav.blade.php"
+			],
+			[
+				"side",
+				"resources\\views\\layouts\\superadmin\\sidenav.blade.php"
+			],
+			[
+				"account",
+				"app\\Http\\Controllers\\AccountsreportController.php"
+			],
+			[
+				"web",
+				"routes\\web.php"
+			],
+			[
+				"collected",
+				"app\\Http\\Controllers\\CollectedFeeController.php"
+			],
+			[
+				"student_basics",
+				"database\\migrations\\2018_01_16_095756_create_student_basics_table.php"
+			],
+			[
+				"recei",
+				"resources\\views\\accounts\\fee\\receipt.blade.php"
+			],
+			[
+				"CollectedFeeController",
+				"app\\Http\\Controllers\\CollectedFeeController.php"
+			],
+			[
+				"help",
+				"app\\helpers.php"
+			],
+			[
+				"studenfee",
+				"app\\StudentFeetypeLink.php"
+			],
+			[
+				"sidenav",
+				"resources\\views\\layouts\\superadmin\\sidenav.blade.php"
+			],
+			[
+				"hel",
+				"app\\helpers.php"
+			],
+			[
+				"main",
+				"public\\js\\main.js"
+			],
+			[
+				"collectedfee",
+				"app\\CollectedFee.php"
+			],
+			[
+				"AccountsreportController",
+				"app\\Http\\Controllers\\AccountsreportController.php"
+			],
+			[
+				"studentbasic",
+				"app\\Http\\Controllers\\StudentBasicController.php"
+			],
+			[
+				"StudentBasicController",
+				"app\\Http\\Controllers\\StudentBasicController.php"
+			],
+			[
+				"FeetypeLink",
+				"database\\migrations\\2017_07_31_125754_create_feetype_standard_links_table.php"
+			],
+			[
+				"StudentFeetypeLink",
+				"database\\migrations\\2018_10_29_163710_create_student_feetype_links_table.php"
+			],
+			[
+				"studentfee",
+				"app\\StudentFeetypeLink.php"
+			],
+			[
+				"feetypel",
+				"app\\Feetype_standard_link.php"
+			],
+			[
+				"Feetype_standard_link",
+				"database\\migrations\\2017_07_31_125754_create_feetype_standard_links_table.php"
+			],
+			[
+				"feetyp",
+				"app\\Http\\Controllers\\FeetypeController.php"
+			],
+			[
+				"student",
+				"app\\Http\\Controllers\\StudentBasicController.php"
+			],
+			[
+				"FeetypeController",
+				"app\\Http\\Controllers\\FeetypeController.php"
+			],
+			[
+				"index.php",
+				"public\\index.php"
+			],
+			[
+				"accountsre",
+				"app\\Http\\Controllers\\AccountsreportController.php"
+			],
+			[
+				"employeeco",
+				"app\\Http\\Controllers\\EmployeeController.php"
+			],
+			[
+				"master",
+				"resources\\views\\layouts\\superadmin\\master.blade.php"
+			],
+			[
+				"positions",
+				"database\\migrations\\2017_11_23_055336_create_positions_table.php"
+			],
+			[
+				"employee",
+				"app\\Employee_joining.php"
+			],
+			[
+				"position",
+				"app\\Position.php"
+			],
+			[
+				"employee_joi",
+				"database\\migrations\\2017_07_31_120002_create_employee_joinings_table.php"
+			],
+			[
+				"siden",
+				"resources\\views\\layouts\\superadmin\\sidenav.blade.php"
+			],
+			[
+				".css",
+				"public\\css\\erp.css"
+			],
+			[
+				"salary",
+				"app\\Http\\Controllers\\SalarysheetController.php"
+			],
+			[
+				"ajax",
+				"app\\Http\\Controllers\\AjaxController.php"
+			],
+			[
+				"ajaxcon",
+				"app\\Http\\Controllers\\AjaxController.php"
+			],
+			[
+				"employeec",
+				"app\\Http\\Controllers\\EmployeeController.php"
+			],
+			[
+				"TeacherProfileController",
+				"app\\Http\\Controllers\\TeacherProfileController.php"
+			],
+			[
+				"SalarysheetController",
+				"app\\Http\\Controllers\\SalarysheetController.php"
+			],
+			[
+				"EmployeePayslipsController",
+				"app\\Http\\Controllers\\EmployeePayslipsController.php"
+			],
+			[
+				"Employee_payslip",
+				"database\\migrations\\2017_07_31_120104_create_employee_payslips_table.php"
+			],
+			[
+				"sala",
+				"app\\Http\\Controllers\\SalarysheetController.php"
+			],
+			[
+				"emplo",
+				"app\\Http\\Controllers\\EmployeeController.php"
+			],
+			[
+				"leave",
+				"database\\migrations\\2018_01_11_100831_create_leave_deduction_amounts_table.php"
+			],
+			[
+				"Employee_payslip_detail",
+				"database\\migrations\\2017_07_31_120336_create_employee_payslip_details_table.php"
+			],
+			[
+				"salar",
+				"app\\Http\\Controllers\\SalarysheetController.php"
+			],
+			[
+				"a475faef2738e48b63907e029ddea5a6d0868a8e",
+				"storage\\framework\\views\\a475faef2738e48b63907e029ddea5a6d0868a8e.php"
+			],
+			[
+				"leave_de",
+				"database\\migrations\\2018_01_11_100831_create_leave_deduction_amounts_table.php"
+			],
+			[
+				"Leave_deduction_amount",
+				"database\\migrations\\2018_01_11_100831_create_leave_deduction_amounts_table.php"
+			],
+			[
+				"empl",
+				"app\\Http\\Controllers\\EmployeeController.php"
+			],
+			[
+				"entry",
+				"app\\Entrypay.php"
+			],
+			[
+				"entrypay",
+				"database\\migrations\\2018_10_22_110057_create_entrypays_table.php"
+			],
+			[
+				"bugreportmail",
+				"resources\\views\\bugreport\\bugreportmail.blade.php"
+			],
+			[
+				"studentba",
+				"app\\Http\\Controllers\\StudentBasicController.php"
+			],
+			[
+				"employee_basic",
+				"database\\migrations\\2017_07_31_095844_create_employee_basics_table.php"
+			],
+			[
+				"stat",
+				"app\\Http\\Controllers\\StatController.php"
+			],
+			[
+				"stat_at",
+				"database\\migrations\\2018_10_17_103117_create_stat_attendances_table.php"
+			],
+			[
+				"statcon",
+				"app\\Http\\Controllers\\StatController.php"
+			],
+			[
+				"helper",
+				"app\\helpers.php"
+			],
+			[
+				"atte",
+				"app\\Http\\Controllers\\AttendanceTeacherController.php"
+			],
+			[
+				"nav.",
+				"resources\\views\\layouts\\superadmin\\nav.blade.php"
+			],
+			[
+				"student/",
+				"resources\\views\\student\\new.blade.php"
+			],
+			[
+				"2aa0d61c050f7045f964559ceda9f5339ec8c069",
+				"storage\\framework\\views\\2aa0d61c050f7045f964559ceda9f5339ec8c069.php"
+			],
+			[
+				"phase",
+				"public\\js\\phase2.js"
+			],
+			[
+				"student_basi",
+				"app\\Student_basic.php"
+			],
+			[
+				"collect",
+				"app\\Http\\Controllers\\CollectedFeeController.php"
+			],
+			[
+				"Student_basic",
+				"database\\migrations\\2018_01_16_095756_create_student_basics_table.php"
+			],
+			[
+				"e79b6a40083e521b5e786d3847d25466048864eb",
+				"storage\\framework\\views\\e79b6a40083e521b5e786d3847d25466048864eb.php"
+			],
+			[
+				"reciep",
+				"resources\\views\\accounts\\fee\\receipt.blade.php"
+			],
+			[
+				"collected_fee",
+				"database\\migrations\\2018_02_07_104304_create_collected_fees_table.php"
+			],
+			[
+				"CollectedDaycareFee",
+				"database\\migrations\\2018_08_31_110725_create_collected_daycare_fees_table.php"
+			],
+			[
+				"Collected_Fee",
+				"database\\migrations\\2018_02_07_104304_create_collected_fees_table.php"
+			],
+			[
+				"CollectedmealFee",
+				"app\\CollectedMealFee.php"
+			],
+			[
+				"CollectedMealFee",
+				"database\\migrations\\2018_03_21_102110_create_collected_meal_fees_table.php"
+			],
+			[
+				"student_ba",
+				"app\\Student_basic.php"
+			],
+			[
+				"transpo",
+				"app\\Http\\Controllers\\TransportFeeController.php"
+			],
+			[
+				"daycare",
+				"app\\Http\\Controllers\\DaycareFeeController.php"
+			],
+			[
+				"transportfee",
+				"app\\Http\\Controllers\\TransportFeeController.php"
+			],
+			[
+				"transport_fee",
+				"database\\migrations\\2018_03_09_112933_create_transport_fee_months_table.php"
+			],
+			[
+				"DaycareFeeMonth",
+				"database\\migrations\\2018_08_31_101901_create_daycare_fee_months_table.php"
+			],
+			[
+				"daycareFee",
+				"app\\DaycareFee.php"
+			],
+			[
+				"StudentwiseReportCardController",
+				"app\\Http\\Controllers\\StudentwiseReportCardController.php"
+			],
+			[
+				"accounts/fee/list",
+				"resources\\views\\accounts\\fee\\list.blade.php"
+			],
+			[
+				"mealtype",
+				"app\\Http\\Controllers\\MealTypeController.php"
+			],
+			[
+				"ajaxcontroller",
+				"app\\Http\\Controllers\\AjaxController.php"
+			],
+			[
+				"ajax c",
+				"app\\Http\\Controllers\\AjaxController.php"
+			],
+			[
+				"daycarefee",
+				"app\\Http\\Controllers\\DaycareFeeController.php"
+			],
+			[
+				"MealTypeController",
+				"app\\Http\\Controllers\\MealTypeController.php"
+			],
+			[
+				"daycare_fe",
+				"database\\migrations\\2018_08_28_115849_create_daycare_fees_table.php"
+			],
+			[
+				"student_day",
+				"database\\migrations\\2018_08_28_153325_create_student_daycares_table.php"
+			],
+			[
+				"student_transa",
+				"database\\migrations\\2018_01_16_102432_create_student_transports_table.php"
+			],
+			[
+				"",
+				"database\\migrations\\2018_01_16_095756_create_student_basics_table.php"
+			],
+			[
+				"student_basic",
+				"database\\migrations\\2018_01_16_095756_create_student_basics_table.php"
+			],
+			[
+				"student_tra",
+				"database\\migrations\\2018_01_16_102432_create_student_transports_table.php"
+			],
+			[
+				"circulars",
+				"database\\migrations\\2018_07_04_122337_create_circulars_table.php"
+			],
+			[
+				"daycare_fee",
+				"database\\migrations\\2018_08_28_115849_create_daycare_fees_table.php"
+			],
+			[
+				"day",
+				"app\\DaycareFee.php"
+			],
+			[
+				"colle",
+				"app\\Http\\Controllers\\CollectedFeeController.php"
+			],
+			[
+				"Collected_fee",
+				"database\\migrations\\2018_02_07_104304_create_collected_fees_table.php"
+			],
+			[
+				"book_basi",
+				"database\\migrations\\2018_06_15_093920_create_book_basics_table.php"
+			],
+			[
+				"book",
+				"app\\BookBasic.php"
+			],
+			[
+				"bookbasic",
+				"app\\Http\\Controllers\\BookBasicController.php"
+			],
+			[
+				"erp.css",
+				"public\\css\\erp.css"
+			],
+			[
+				"websi",
+				"public\\js\\website.js"
+			],
+			[
+				"sendmai",
+				"app\\Http\\Controllers\\SendmailsController.php"
+			],
+			[
+				"accessionecord",
+				"app\\AccessionRecord.php"
+			],
+			[
+				"circulation",
+				"app\\Http\\Controllers\\CirculationController.php"
+			],
+			[
+				"website",
+				"public\\js\\website.js"
+			],
+			[
+				"admissionco",
+				"app\\Http\\Controllers\\AdmissionsController.php"
+			],
+			[
+				"SendmailsController",
+				"app\\Http\\Controllers\\SendmailsController.php"
+			],
+			[
+				"admission_other",
+				"database\\migrations\\2017_09_21_111728_create_admission_otherdetails_table.php"
+			],
+			[
+				"purchase",
+				"app\\Http\\Controllers\\PurchaseHistoryController.php"
+			],
+			[
+				"45c79171c8c2df187b96edb4ced8c13caab6942d",
+				"storage\\framework\\views\\45c79171c8c2df187b96edb4ced8c13caab6942d.php"
+			],
+			[
+				"6dafb2eac5a67612c8b3dbb522d12f4022b24c1e",
+				"storage\\framework\\views\\6dafb2eac5a67612c8b3dbb522d12f4022b24c1e.php"
+			],
+			[
+				"fd372a47ca2622f1b7daae1b4a68b6c7858aeec3",
+				"storage\\framework\\views\\fd372a47ca2622f1b7daae1b4a68b6c7858aeec3.php"
+			],
+			[
+				"termwise_g",
+				"database\\migrations\\2018_06_13_115008_create_termwise_gazette1st2nd_students_table.php"
+			],
+			[
+				"resultcontrol",
+				"app\\Http\\Controllers\\ResultController.php"
+			],
+			[
+				"stu",
+				"app\\Http\\Controllers\\StudentwiseReportCardController.php"
+			],
+			[
+				"AdmissionsController",
+				"app\\Http\\Controllers\\AdmissionsController.php"
+			],
+			[
+				"d5c19bc546b2c45f9d18dfdb241aac7c4e1b95f6",
+				"storage\\framework\\views\\d5c19bc546b2c45f9d18dfdb241aac7c4e1b95f6.php"
+			],
+			[
+				"5e2229f114e181493008e102e1350e62f8d0e954",
+				"storage\\framework\\views\\5e2229f114e181493008e102e1350e62f8d0e954.php"
+			],
+			[
+				"1526097eccc8331ad17ab7ae528ed28d3add4517",
+				"storage\\framework\\views\\1526097eccc8331ad17ab7ae528ed28d3add4517.php"
+			],
+			[
+				"studenttc\\view.blade.php",
+				"resources\\views\\studenttc\\view.blade.php"
+			],
+			[
+				"send",
+				"app\\Http\\Controllers\\SendmailsController.php"
+			],
+			[
+				"admissionc",
+				"app\\Http\\Controllers\\AdmissionsController.php"
+			],
+			[
+				"selforder",
+				"app\\Http\\Controllers\\SelfOrderController.php"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": false,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 398.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
